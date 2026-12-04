@@ -1,0 +1,9 @@
+{
+    "model_name": "riverstrike-jishui-v1-600M-Base",
+    "d_model": 1536,
+    "n_head": 12,
+    "n_layer": 16,
+    "max_seq_len": 4096,
+    "rope_theta": 1000000,
+    "default_system_prompt": ""
+}

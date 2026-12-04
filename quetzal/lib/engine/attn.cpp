@@ -164,7 +164,6 @@ static void visualize_attn(runtime::runtime& rt,
 
 void attn_mode(const util::cli& cli) {
     runtime::runtime rt(cli);
-    std::mt19937_64 gen(42);
     auto& model = rt.get_model();
 
     const std::string prompt = cli.get_system_prompt().empty()
